@@ -1,0 +1,9 @@
+# VentanaInteractiva.unity (placeholder)
+Configura en esta escena:
+- Canvas con Scale with Screen Size (1920x1080)
+- Título (TextMeshPro) con anchor Top Center
+- Navegación (tres botones: Inicio, Catálogo, Contacto)
+- Tres botones principales al centro
+- Cuatro iconos anclados en esquinas
+- Tres botones de enlaces anclados al costado derecho
+- Empty GameObject con scripts AbrirEnlace.cs, BotonesAcciones.cs, Navegacion.cs
